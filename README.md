@@ -50,42 +50,9 @@
   - Bionic Reading
 - Offline reading & Library
 - Reading history
+- New Chapter Updates
 
 ----------------
-
-### TODO
-
-#### must have
-
-- [x] basic source browsing and reading
-- [x] improve ui for details and chapters page
-- [x] chapter sort
-- [x] cache http responses (reduce load on sources)
-- [x] chapter search
-- [x] complete search page with keyword search
-- [x] reader text formatting with font size and bg/text color selection
-- [x] continuous vertical scroll for reader
-- [x] add error text/art to denote no results found in search
-- [x] add settings page with theme selection
-- [x] new app update notifier
-- [x] sources list selection
-- [x] add personal source
-- [x] remembering source selection (only one source at a time, that's the rule)
-- [x] database
-    - [x] add to library, only store novel in db
-    - [x] add msg for empty library
-    - [x] download chapters for offline view, save everything to db
-    - [x] saving read state for each item
-
-#### could have
-
-- [ ] advanced search techniques
-- [ ] source management tools ?
-- [ ] export into x formats
-- [ ] metrics if possible
-- [ ] backup data, migrations
-- [x] novel updates
-- [ ] animations
 
 ### Disclaimer
 
